@@ -1,0 +1,32 @@
+header{
+    background: rgba(0, 226, 0, 0.849);
+    text-align: center;
+    width: 1000px;
+    font-size: 90px;
+    margin: auto;
+    border: 15px solid black;
+    border-radius: 7px;
+    color: white;
+    box-shadow: 15px 15px 8px black;
+}
+section{
+    margin-top: 300px;
+    margin-left: 650px;
+    background: rgba(0, 216, 97, 0.623);
+    text-align: center;
+    font-size: 60px;
+    width: 600px;
+    border: 15px solid rgb(0, 0, 0);
+}
+div{
+    background: rgba(255, 94, 0, 0.774);
+    text-align: center;
+    margin-top: 300px;
+    width: 600px;
+    font-size: 30px;
+
+}
+#sonsreferencias{
+    margin-top: -30px;
+    margin-left: 900px;
+}

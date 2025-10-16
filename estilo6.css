@@ -1,0 +1,40 @@
+#pergunta6{
+    background: rgba(0, 133, 0, 0.438);
+    font-size: 60px;
+    width: 1500px;
+    border-radius: 15px;
+    text-align: center;
+    margin: auto;
+    border: 10px solid black;
+    box-shadow: 15px 15px 8px black;
+}
+input{
+    background: rgba(0, 94, 0, 0.438);
+    font-size: 50px;
+    margin-top: 55px;
+    border-radius: 25px;
+    box-shadow: 15px 15px 8px black;
+    border: 5px solid black;
+}
+body{
+    background-image: url(istockphoto-2185794282-612x612.jpg);
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+div{
+    width: 870px;
+    margin-top: 20px;
+    border-radius: 45px;
+    text-align: left;
+}
+#botaoavançar6{
+    background: yellow;
+    font-size: 20px;
+    border-radius: 20px;
+    width: 250px;
+    margin-left: 1400px;
+    margin-top: 100px;
+    text-align: center;
+    border: 5px solid black;
+}
